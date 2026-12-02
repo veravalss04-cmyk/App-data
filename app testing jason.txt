@@ -9,7 +9,7 @@
   ],
   [
     "FOOTWARE",
-    "CHAPAL",
+    "URL",
     "CHAPAL",
     "https://contents.mediadecathlon.com/p2819190/4c689ea7679c2eaa03c610b3e2374416/p2819190.jpg",
     "600",
@@ -17,7 +17,7 @@
   ],
   [
     "SHOES",
-    "SHOES BUUTOM VIEW",
+    "URL",
     "SHOES BUUTOM VIEW",
     "https://contents.mediadecathlon.com/p2819190/4c689ea7679c2eaa03c610b3e2374416/p2819190.jpg",
     "600",
