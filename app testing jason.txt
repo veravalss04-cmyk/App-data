@@ -12,7 +12,7 @@
     "https://assets1.progressivegrocer.com/images/v/max_width_1440/files/s3fs-public/2024-04/grocery_basket_inflation.jpg",
     "CHAPAL",
     "https://contents.mediadecathlon.com/p2819190/4c689ea7679c2eaa03c610b3e2374416/p2819190.jpg",
-    "600",
+    "2",
     "700"
   ],
   [
@@ -20,7 +20,7 @@
     "https://assets1.progressivegrocer.com/images/v/max_width_1440/files/s3fs-public/2024-04/grocery_basket_inflation.jpg",
     "SHOES BUUTOM VIEW",
     "https://contents.mediadecathlon.com/p2819190/4c689ea7679c2eaa03c610b3e2374416/p2819190.jpg",
-    "600",
+    "2",
     "700"
   ]
 ]
