@@ -81,7 +81,7 @@
     "ડીસી મોટર અને જનરેટર",
     "ELECTRICAL ASISTANT BRAMHASTRA BATCH 2030",
     "Dravid Sir",
-    "LIVE",
+    "FINISHED",
     "9",
     "",
     "",
@@ -91,10 +91,10 @@
     ""
   ],
   [
-    "આલ્ટરનેટર (લેક્ચર 1)",
+    "આલ્ટરનેટર ",
     "ELECTRICAL ASISTANT BRAMHASTRA BATCH 2031",
     "Dravid Sir",
-    "schedule",
+    "LIVE",
     "10",
     "",
     "",
